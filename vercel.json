@@ -1,8 +1,9 @@
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/(.*)",
-      "destination": "/api/$1"
+      "destination": "https://peleg2210.me/$1",
+      "permanent": true
     }
   ]
 }
